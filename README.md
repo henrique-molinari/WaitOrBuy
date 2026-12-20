@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <a href="https://waitorbuy.guaxim.com"><img alt="Acessar o WaitOrBuy" src="https://img.shields.io/badge/Acessar%20o%20WaitOrBuy-waitorbuy.guaxim.com-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+<p align="center">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white">
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white">
   <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black">
@@ -151,6 +155,18 @@ A lista viva está em `GET /api/platforms` e na tela **Lojas**. Fontes descartad
 ## Documentação
 
 [API](docs/API.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Contratos](docs/CONTRACTS.md) · [Dicionário de dados](docs/DATA_DICTIONARY.md) · [Notas das fontes](docs/API_NOTES.md) · [Apresentação](docs/APRESENTACAO.md) · [Roteiro da demo](docs/DEMO_SCRIPT.md) · [Checklist de requisitos](docs/CHECKLIST_REQUISITOS.md) · [Revisão jurídica](docs/REVISAR_JURIDICO.md)
+
+## Licença
+
+**Todos os direitos reservados à Guaxim.** O WaitOrBuy é obra autoral de **Henrique Molinari** e **João Augusto de Freitas**. Todos os direitos do projeto são dos autores e **ninguém pode copiar ou plagiar**, no todo ou em parte, nem modificar, redistribuir, hospedar ou reaproveitar o código, a marca e a identidade visual, sem autorização prévia e por escrito. Ver o arquivo [LICENSE](LICENSE).
+
+## Segurança
+
+Veja a [Política de segurança](SECURITY.md).
+
+### Como reportar uma vulnerabilidade
+
+Não abra uma issue pública. Use a aba **Security** do repositório e clique em **Report a vulnerability** para enviar um relatório privado, com a descrição, os passos para reproduzir e o impacto. A meta é responder em até 5 dias úteis. Detalhes em [SECURITY.md](SECURITY.md).
 
 ## Pendências
 
