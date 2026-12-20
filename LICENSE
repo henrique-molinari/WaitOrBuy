@@ -1,15 +1,172 @@
-Copyright (c) 2026 Guaxim - Henrique Molinari e João Augusto de Freitas. Todos os direitos reservados.
+LICENÇA PROPRIETÁRIA - WAITORBUY
 
-WaitOrBuy é obra autoral de Henrique Molinari e João Augusto de Freitas, em nome da Guaxim.
-TODOS OS DIREITOS DO PROJETO PERTENCEM AOS AUTORES. NINGUÉM PODE COPIAR OU PLAGIAR.
+Copyright (c) 2026 Guaxim. Todos os direitos reservados.
+All rights reserved.
 
-É proibido, sem autorização prévia e por escrito dos autores:
-  1. copiar, reproduzir, duplicar ou plagiar o software, no todo ou em parte;
-  2. modificar, adaptar ou criar obras derivadas;
-  3. distribuir, publicar, sublicenciar, vender ou hospedar o software ou qualquer parte dele;
-  4. usar o código, a marca, a identidade visual, a documentação ou os dados coletados em outro projeto, comercial ou não.
+WaitOrBuy é uma obra de propriedade da Guaxim. Todos os direitos sobre o
+código-fonte, o design, a interface, o nome, o logotipo, os textos, as regras
+de cálculo e a ideia do projeto pertencem à Guaxim e são exercidos
+integralmente por HENRIQUE MOLINARI e JOÃO AUGUSTO DE FREITAS.
 
-A visualização do código-fonte neste repositório não concede nenhuma licença de uso.
-O uso indevido sujeita o infrator às medidas cabíveis previstas na legislação de direitos autorais.
-O software é fornecido "no estado em que se encontra", sem garantia de qualquer tipo.
-Para pedir autorização, entre em contato com os autores.
+ESTE PROJETO NÃO É SOFTWARE LIVRE NEM DE CÓDIGO ABERTO. Nenhuma licença de
+uso, cópia, modificação ou distribuição é concedida, expressa ou implícita,
+além das permissões abaixo.
+
+1. TITULARIDADE
+O software "WaitOrBuy" (o "Software"), incluindo código-fonte, código-objeto,
+scripts de coleta e tratamento de dados (ETL), esquemas e migrações de banco,
+documentação, textos, interface, identidade visual, logotipos, o nome
+"WaitOrBuy" e a regra de decisão "vale esperar?", é de propriedade exclusiva
+da Guaxim, representada e exercida integralmente por Henrique Molinari e João
+Augusto de Freitas (em conjunto, os "Titulares"), e é protegido pela legislação brasileira, em especial pela
+Constituição Federal (art. 5º, XXVII), pela Lei nº 9.609/1998 (Lei do
+Software), pela Lei nº 9.610/1998 (Lei de Direitos Autorais), pelo Código
+Penal (art. 184) e por tratados internacionais de que o Brasil é parte.
+
+2. NENHUMA LICENÇA CONCEDIDA
+Este repositório NÃO é software livre nem de código aberto. Nada neste
+repositório concede a qualquer pessoa, de forma expressa ou implícita, o
+direito de usar, executar, copiar, modificar, mesclar, publicar, distribuir,
+sublicenciar, vender, hospedar, oferecer como serviço, criar obras derivadas
+ou, de qualquer outra forma, explorar o Software, no todo ou em parte.
+Qualquer uso depende de autorização prévia, expressa e por escrito dos
+Titulares, conforme os arts. 9º da Lei nº 9.609/1998 e 29 da Lei nº 9.610/1998.
+Todos os direitos não concedidos expressamente ficam reservados.
+
+3. O QUE VOCÊ PODE FAZER
+Sem precisar de autorização, é permitido:
+a) acessar e usar o site publicado em https://waitorbuy.guaxim.com como
+   usuário final, para uso pessoal e não comercial, dentro do uso normal
+   (consultar preços, histórico, veredito, wishlist e alertas). Os dados que
+   você cadastra (wishlist e alertas) continuam sendo seus;
+b) ler o código-fonte no GitHub apenas para conhecê-lo ou avaliá-lo, sem
+   reproduzi-lo, quando o repositório estiver visível para você;
+c) citar o projeto, indicando a autoria dos Titulares, em trabalhos, notícias
+   e resenhas, na medida do direito de citação (art. 46, III, da Lei nº
+   9.610/1998), sem reproduzir o Software;
+d) reportar vulnerabilidades pelo canal descrito em SECURITY.md, de boa-fé;
+e) exercer qualquer direito que a lei garanta e que não possa ser afastado
+   por contrato, como a cópia de segurança por quem tenha licença válida
+   (art. 6º da Lei nº 9.609/1998).
+
+4. O QUE VOCÊ NÃO PODE FAZER
+Sem autorização escrita dos Titulares, é proibido:
+a) copiar, reproduzir, duplicar ou plagiar o Software, ou partes dele, para
+   outro repositório, produto, serviço ou projeto, comercial ou não;
+a.1) copiar a ideia, o conceito, a interface, as regras de cálculo ou o
+   funcionamento do projeto para criar produto igual ou semelhante;
+a.2) usar o Software como base de outro projeto;
+b) modificar, adaptar, traduzir ou criar obras derivadas do Software;
+c) distribuir, publicar, sublicenciar, vender, alugar, emprestar ou hospedar
+   o Software, ou oferecê-lo como serviço, inclusive em cópia (clone, fork
+   fora do GitHub, espelho ou "versão própria");
+d) usar o nome "WaitOrBuy" e "Guaxim", os logotipos e a identidade visual, ou
+   criar nome, marca ou aparência que possa causar confusão com eles;
+e) usar o código, a documentação ou os dados para treinar, ajustar ou avaliar
+   sistemas de inteligência artificial ou modelos de aprendizado de máquina,
+   nem para compor bases de dados;
+f) coletar de forma automatizada e em massa (scraping, crawlers, robôs) o
+   site, a API ou os dados de preços, histórico e vereditos, ou revendê-los;
+g) realizar engenharia reversa, descompilar ou desmontar o Software, exceto
+   na medida em que a lei aplicável permitir expressamente, apesar desta
+   restrição;
+h) remover ou alterar avisos de direitos autorais, de autoria ou de licença;
+i) apresentar o Software ou parte dele como de autoria de terceiros ou sua;
+i.1) usar o Software, o nome, o logotipo ou o design para fins comerciais;
+j) tentar obter acesso não autorizado, burlar autenticação, sobrecarregar ou
+   atacar o site, a API, os bancos de dados ou o servidor que os hospeda.
+
+5. ACESSO CONCEDIDO A PESSOAS DETERMINADAS
+O acesso a este repositório que os Titulares concederem a pessoas
+determinadas (colaboradores, revisores, avaliadores) é pessoal,
+intransferível, revogável a qualquer momento e limitado à finalidade indicada
+pelos Titulares. Esse acesso não constitui licença nem cessão de qualquer
+direito.
+
+6. CONTRIBUIÇÕES
+Nenhuma contribuição (código, texto, ideia, correção ou sugestão) será
+incorporada ao Software sem acordo prévio, por escrito, que transfira aos
+Titulares os direitos patrimoniais necessários sobre ela. Enviar uma
+contribuição não gera, por si só, direito de coautoria, remuneração ou
+licença.
+
+7. COMPONENTES E MARCAS DE TERCEIROS
+O Software utiliza bibliotecas e ferramentas de terceiros (entre elas Python,
+FastAPI, React, Vite, PostgreSQL, MongoDB e Firebase), cada uma sujeita à sua
+própria licença e de titularidade de seus respectivos autores. Esta licença não
+altera nem restringe os direitos que essas licenças concedem sobre tais
+componentes.
+Nomes, marcas, capas, imagens e preços de jogos e de lojas (como Steam, Epic
+Games Store, GOG, Nuuvem, Instant Gaming e CheapShark) pertencem aos seus
+respectivos titulares e são citados apenas para fins informativos, sem
+vínculo, patrocínio ou endosso. As fontes de dados e suas condições de uso
+estão registradas em docs/API_NOTES.md e docs/REVISAR_JURIDICO.md.
+
+8. DADOS PESSOAIS
+Os dados pessoais dos usuários do site são tratados conforme a Lei nº
+13.709/2018 (LGPD), apenas para autenticação, wishlist e alertas. Quem obtiver
+acesso indevido a esses dados responde nos termos da lei.
+
+9. RESSALVA SOBRE O GITHUB
+Se os Titulares tornarem este repositório público, os Termos de Serviço do
+GitHub podem conceder a outros usuários da plataforma direitos limitados de
+visualização e de bifurcação (fork) dentro do próprio GitHub. Essa concessão
+se limita ao que os Termos de Serviço do GitHub determinam, não é ampliada por
+este documento e não autoriza qualquer uso fora da plataforma.
+
+10. NÃO CONSTITUI CONSULTORIA
+O veredito "vale esperar?", as previsões e os preços exibidos são estimativas
+com finalidade informativa, podem estar desatualizados ou incompletos e podem
+usar valores convertidos (marcados como estimativa). Não constituem
+recomendação de compra nem garantia de preço futuro. Confira sempre o preço na
+loja antes de comprar.
+
+11. SEM GARANTIA E LIMITAÇÃO DE RESPONSABILIDADE
+Na máxima extensão permitida pela lei aplicável, o Software é fornecido "no
+estado em que se encontra", sem garantia de qualquer natureza, e os Titulares
+não respondem por perdas, danos ou decisões tomadas com base nos resultados do
+Software.
+
+12. VIOLAÇÃO, SANÇÕES E LEGISLAÇÃO APLICÁVEL
+Qualquer uso não autorizado por esta licença sujeita o infrator, sem prejuízo
+de outras medidas, às seguintes consequências:
+a) Civil: ação de abstenção da prática do ato, sob pena de multa diária, e
+   indenização por perdas e danos, materiais e morais (arts. 12 e 14 da Lei
+   nº 9.609/1998; arts. 101 a 110 da Lei nº 9.610/1998), incluindo a
+   apreensão e a suspensão da divulgação das cópias e a responsabilidade
+   solidária de quem distribuir, vender ou hospedar cópias irregulares;
+b) Penal: violar direitos de autor de programa de computador é crime, com
+   pena de detenção de seis meses a dois anos ou multa (art. 12 da Lei nº
+   9.609/1998); se a violação consistir em reprodução, no todo ou em parte,
+   para fins de comércio, sem autorização expressa, a pena é de reclusão de
+   um a quatro anos e multa (art. 12, § 1º). Também se aplica o art. 184 do
+   Código Penal (violação de direito autoral);
+c) Contratual e de plataforma: revogação imediata de qualquer acesso, e
+   denúncia do conteúdo infrator ao GitHub, a provedores de hospedagem e a
+   mecanismos de busca (notificação de remoção por violação de direitos
+   autorais);
+d) Acesso indevido: invadir ou tentar invadir os sistemas pode configurar o
+   crime do art. 154-A do Código Penal (invasão de dispositivo informático).
+
+13. LEI APLICÁVEL E FORO
+Esta licença é regida pelas leis da República Federativa do Brasil. Fica
+eleito o foro da comarca do domicílio dos Titulares para dirimir
+controvérsias, ressalvadas as hipóteses em que a lei determine foro diverso.
+
+14. CONTATO PARA AUTORIZAÇÕES
+Pedidos de autorização ou de licenciamento comercial devem ser feitos aos
+Titulares pelos perfis no GitHub: https://github.com/henrique-molinari e
+https://github.com/joaoaugusto-dev.
+
+---
+ENGLISH NOTICE
+WaitOrBuy is proprietary software owned by Guaxim. Copyright (c) 2026 Guaxim.
+All rights exercised by Henrique Molinari and João Augusto de Freitas. All
+rights reserved. No license is
+granted to use, copy, plagiarize, modify, distribute, host or otherwise exploit
+this software, in whole or in part, without prior written permission from the
+copyright holders. Viewing the source code does not grant any license.
+Unauthorized use may result in civil, administrative and criminal liability
+under Brazilian copyright law. Third-party components remain under their own
+licenses. See the sections above (in Portuguese) for the full terms, which
+prevail.

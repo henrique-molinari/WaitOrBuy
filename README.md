@@ -158,7 +158,18 @@ A lista viva está em `GET /api/platforms` e na tela **Lojas**. Fontes descartad
 
 ## Licença
 
-**Todos os direitos reservados à Guaxim.** O WaitOrBuy é obra autoral de **Henrique Molinari** e **João Augusto de Freitas**. Todos os direitos do projeto são dos autores e **ninguém pode copiar ou plagiar**, no todo ou em parte, nem modificar, redistribuir, hospedar ou reaproveitar o código, a marca e a identidade visual, sem autorização prévia e por escrito. Ver o arquivo [LICENSE](LICENSE).
+**Licença proprietária. Todos os direitos reservados à Guaxim.** O WaitOrBuy é uma obra da **Guaxim**, com os direitos exercidos integralmente por **Henrique Molinari** e **João Augusto de Freitas**. Todos os direitos sobre o código, o design, o nome, a ideia e o conceito do projeto são nossos e **ninguém pode copiar ou plagiar**. Não é software livre nem de código aberto.
+
+| Você **pode** | Você **não pode** |
+|---|---|
+| Usar o site <https://waitorbuy.guaxim.com> como usuário final | Copiar, plagiar ou reaproveitar o código, a ideia, o conceito, a marca ou a identidade visual para criar produto igual ou semelhante |
+| Ler o código para conhecer ou avaliar | Modificar, criar obras derivadas ou redistribuir |
+| Citar o projeto, com a autoria dos autores | Hospedar uma cópia ou oferecê-lo como serviço |
+| Reportar vulnerabilidades de boa-fé ([SECURITY.md](SECURITY.md)) | Fazer scraping em massa, treinar modelos de IA com o conteúdo ou fazer engenharia reversa |
+
+**Sanções:** o uso indevido sujeita o infrator a ação de abstenção com multa e indenização por perdas e danos (Leis nº 9.609/1998 e nº 9.610/1998), além de responsabilização penal (art. 12 da Lei nº 9.609/1998: detenção de 6 meses a 2 anos ou multa, e reclusão de 1 a 4 anos e multa se a cópia for para fins de comércio; art. 184 do Código Penal).
+
+O texto completo, com titularidade, usos proibidos, componentes de terceiros, foro e aviso em inglês, está no arquivo [LICENSE](LICENSE).
 
 ## Segurança
 
