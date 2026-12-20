@@ -5,6 +5,10 @@ Na raiz do projeto (`waitorbuy`), com o Docker Desktop aberto. Não use `make`, 
 ```bash
 docker compose up -d --build --wait
 ```
+curl.exe -H "X-Admin-Token: @#Hrk1507" "http://localhost:8001/api/admin/wishlist-deals?cooldown_days=0"
+
+curl.exe -H "X-Admin-Token: @#Hrk1507" http://localhost:8001/api/admin/wishlist-deals
+
 
 - **Front:** http://localhost:5173
 - **API:** http://localhost:8001 (documentação interativa em http://localhost:8001/docs)

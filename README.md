@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="docs/assets/logo.svg" alt="Logo WaitOrBuy" width="220">
+  <img src="docs/assets/logo.svg#gh-light-mode-only" alt="Logo WaitOrBuy" width="220">
+  <img src="docs/assets/logo-dark.svg#gh-dark-mode-only" alt="Logo WaitOrBuy" width="220">
 </p>
 
 <p align="center">
-  <img src="docs/assets/wordmark.svg" alt="WaitOrBuy" width="420">
+  <img src="docs/assets/wordmark.svg#gh-light-mode-only" alt="WaitOrBuy" width="420">
+  <img src="docs/assets/wordmark-dark.svg#gh-dark-mode-only" alt="WaitOrBuy" width="420">
 </p>
 
 <p align="center">
